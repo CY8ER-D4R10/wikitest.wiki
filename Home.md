@@ -13,7 +13,19 @@ This wiki serves as a demonstration of how to work with GitHub Wikis. It include
 Below is a code snippet sourced from my Gist:  
 
 ```
-<insert your code snippet from Gist here>
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mein Gist mit Bild</title>
+</head>
+<body>
+    <h1>Willkommen zu meinem Gist</h1>
+    <p>Hier ist ein Bild, das ich hinzugefügt habe:</p>
+    <img decoding="async" src="pexels-photo-29734293.jpeg" alt="grece Image" title="grece Image">
+</body>
+</html>
 ```  
 
 ---
